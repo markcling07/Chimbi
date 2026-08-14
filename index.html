@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Doe — Product Designer</title>
+  <meta name="description" content="Portfolio of John Doe, Product Designer at Webflow, previously at Apple.">
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="browser-viewport">
+    <main class="page-container">
+      
+      <!-- Top URL Pill -->
+      <div class="top-url-bar">
+        <span class="url-pill">modul.so/johndoe</span>
+      </div>
+
+      <!-- Hero Header Section -->
+      <header class="hero-section">
+        <!-- Avatar -->
+        <div class="avatar-wrapper">
+          <div class="avatar-box">
+            <!-- Stylized silhouette portrait on vibrant orange -->
+            <svg class="avatar-img" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100" height="100" rx="20" fill="#E84A15" />
+              <!-- Portrait silhouette with high contrast shadow and highlight -->
+              <path d="M50 20C41.7 20 35 26.7 35 35C35 41.5 39.2 47 45 49.2V54H38C29.2 54 22 61.2 22 70V84H78V70C78 61.2 70.8 54 62 54H55V49.2C60.8 47 65 41.5 65 35C65 26.7 58.3 20 50 20Z" fill="#111111" />
+              <path d="M48 24C43 25.5 39 30 39 36C39 42 42.5 46.5 47 48L49 43C45.5 41.8 43 38.5 43 35C43 30.5 46 27 50 26C49.3 25.3 48.7 24.6 48 24Z" fill="#333333" />
+              <path d="M55 35C55 33 53.5 31.5 51.5 31.5C49.5 31.5 48 33 48 35C48 37 49.5 38.5 51.5 38.5C53.5 38.5 55 37 55 35Z" fill="#1c1c1c" />
+              <path d="M62 70C62 64.5 57.5 60 52 60H48C42.5 60 38 64.5 38 70V84H62V70Z" fill="#1c1c1c" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Headline & Bio -->
+        <div class="intro-content">
+          <h1 class="headline">
+            Hi I’m John Doe — I’m a Product Designer at Webflow. <span class="muted-text">Previously at Apple.</span>
+          </h1>
+          <p class="bio">
+            I am a seasoned product designer with 5 years of experience specializing in crafting creative tools solutions and empowering creatives.
+          </p>
+        </div>
+
+        <!-- Audio Player & Status Pill Bar -->
+        <div class="status-bar">
+          <!-- Voice Note Pill -->
+          <div class="audio-note-card" id="audioNoteCard" role="region" aria-label="Audio introduction">
+            <button class="audio-play-btn" id="audioPlayBtn" aria-label="Play audio note">
+              <svg class="icon-play" id="playIcon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              <svg class="icon-pause hidden" id="pauseIcon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+              </svg>
+            </button>
+            <div class="waveform" id="waveform">
+              <!-- Dynamically rendered waveform bars -->
+            </div>
+            <span class="audio-timestamp" id="audioTimestamp">0:32</span>
+          </div>
+
+          <!-- Availability Badge -->
+          <div class="availability-badge">
+            <span class="status-dot"></span>
+            <span class="status-text">Available for Work</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Bento Grid Section -->
+      <section class="bento-grid" aria-label="Selected Highlights">
+        
+        <!-- CARD 1: Experience -->
+        <article class="bento-card card-experience">
+          <div class="card-pill">
+            <svg class="pill-icon linkedin-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.46 1.46 0 1 0 0-2.92 1.46 1.46 0 0 0 0 2.92M7.86 18.5V10.13H5.07V18.5h2.79z"/>
+            </svg>
+            <span>Experience</span>
+          </div>
+
+          <div class="timeline-container">
+            <div class="timeline-line"></div>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-year">2020</span>
+                  <a href="#producer" class="timeline-role">Producer’s Club & CRT</a>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-year">2021</span>
+                  <a href="#producer" class="timeline-role">Producer’s Club & CRT</a>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-year">2022</span>
+                  <a href="#producer" class="timeline-role">Producer’s Club & CRT</a>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-year">2023</span>
+                  <a href="#producer" class="timeline-role">Producer’s Club & CRT</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- CARD 2: What I'm Listening -->
+        <article class="bento-card card-music">
+          <div class="card-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+              <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+            </svg>
+            <span>What I'm listening</span>
+          </div>
+
+          <div class="music-player-layout">
+            <!-- Album Cover Art (IGOR by Tyler, The Creator) -->
+            <div class="album-cover">
+              <div class="igor-art">
+                <div class="igor-pink-bg">
+                  <div class="igor-portrait">
+                    <!-- Stylized Igor portrait silhouette -->
+                    <svg viewBox="0 0 100 100" class="igor-svg">
+                      <rect width="100" height="100" fill="#f4a5ba" />
+                      <circle cx="50" cy="40" r="24" fill="#181818" />
+                      <rect x="42" y="24" width="16" height="6" rx="3" fill="#ffffff" />
+                      <path d="M30 78C30 65 39 58 50 58C61 58 70 65 70 78V85H30V78Z" fill="#181818" />
+                      <circle cx="45" cy="38" r="3" fill="#ffffff" />
+                      <circle cx="55" cy="38" r="3" fill="#ffffff" />
+                    </svg>
+                  </div>
+                  <div class="igor-footer-label">
+                    <span class="igor-title">IGOR</span>
+                    <span class="igor-sub">ALL SONGS WRITTEN, PRODUCED AND ARRANGED BY TYLER OKONMA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Player Details & Controls -->
+            <div class="music-details">
+              <div class="track-header">
+                <h3 class="track-title">IGOR'S THEME</h3>
+                <p class="track-artist">Tyler, The Creator</p>
+              </div>
+
+              <!-- Progress bar -->
+              <div class="music-progress-wrapper">
+                <div class="progress-bar-bg" id="musicProgressBg">
+                  <div class="progress-bar-fill" id="musicProgressFill" style="width: 42%;"></div>
+                </div>
+                <span class="music-time" id="musicTime">00:34</span>
+              </div>
+
+              <!-- Media Action Buttons -->
+              <div class="media-controls">
+                <button class="control-btn" id="prevTrackBtn" aria-label="Previous track">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/>
+                  </svg>
+                </button>
+                <button class="control-btn play-pause-btn" id="musicPlayBtn" aria-label="Play/Pause track">
+                  <svg class="music-icon-pause" id="musicPauseIcon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                  </svg>
+                  <svg class="music-icon-play hidden" id="musicPlayIcon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                </button>
+                <button class="control-btn" id="nextTrackBtn" aria-label="Next track">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/>
+                  </svg>
+                </button>
+                <button class="control-btn volume-btn" id="volumeBtn" aria-label="Volume control">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3: What I'm Reading -->
+        <article class="bento-card card-reading">
+          <div class="card-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+            <span>What I’m reading</span>
+          </div>
+
+          <div class="reading-body">
+            <div class="book-info">
+              <h3 class="book-title">The intelligent Investor</h3>
+              <p class="book-author">Benjamin Graham</p>
+            </div>
+            
+            <!-- Book 3D Mockup Graphic -->
+            <div class="book-mockup-wrapper">
+              <div class="book-cover">
+                <div class="book-spine-crease"></div>
+                <div class="book-inner-art">
+                  <div class="book-top-text">THE DEFINITIVE BOOK ON VALUE INVESTING</div>
+                  <div class="book-main-title">THE<br>INTELLIGENT<br>INVESTOR</div>
+                  <div class="book-author-name">BENJAMIN GRAHAM</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4: Map / Location -->
+        <article class="bento-card card-map">
+          <div class="card-pill floating-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="10" r="3"></circle>
+              <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"></path>
+            </svg>
+            <span>Map</span>
+          </div>
+
+          <div class="map-visual">
+            <svg class="map-svg" viewBox="0 0 300 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="240" fill="#f8fafc" />
+              <!-- Map secondary terrain / grid lines -->
+              <path d="M-20 40 Q 60 70 140 30 T 320 60" stroke="#e2e8f0" stroke-width="14" fill="none"/>
+              <path d="M-20 160 Q 80 120 180 170 T 320 140" stroke="#e2e8f0" stroke-width="12" fill="none"/>
+              <path d="M40 -20 Q 60 80 40 180 T 60 260" stroke="#edf2f7" stroke-width="8" fill="none"/>
+              <path d="M120 -20 Q 150 90 130 180 T 150 260" stroke="#edf2f7" stroke-width="9" fill="none"/>
+              <path d="M220 -20 Q 200 90 230 180 T 210 260" stroke="#edf2f7" stroke-width="7" fill="none"/>
+              
+              <!-- Primary Highways -->
+              <path d="M-10 90 C 80 85, 140 110, 310 95" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+              <path d="M180 -10 C 175 70, 185 160, 170 250" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+              <path d="M60 20 L 260 220" stroke="#ffffff" stroke-width="4"/>
+              <path d="M20 220 L 240 20" stroke="#ffffff" stroke-width="4"/>
+              
+              <!-- Waterway subtle -->
+              <path d="M260 -20 C 270 60, 240 120, 290 200" stroke="#e0f2fe" stroke-width="12" fill="none"/>
+
+              <!-- Map Point & Radar -->
+              <circle cx="170" cy="115" r="18" fill="#3b82f6" fill-opacity="0.12" class="map-pulse-ring"/>
+              <circle cx="170" cy="115" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+              
+              <!-- District texts -->
+              <text x="30" y="88" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9" font-weight="600" letter-spacing="0.5">CENTRAL LA</text>
+              <text x="140" y="195" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9" font-weight="500">Vernon</text>
+              <text x="110" y="122" fill="#334155" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.3">Los Angeles</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- CARD 5: Photo / Passion -->
+        <article class="bento-card card-photo">
+          <div class="photo-container">
+            <img 
+              src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=600&q=80" 
+              alt="Teaching football on a sunny green field" 
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="photo-glass-pill">
+              <span class="emoji">⚽</span>
+              <span class="pill-text">I love teaching football</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6: How I Work (Interactive Process) -->
+        <article class="bento-card card-process">
+          <div class="card-pill">
+            <svg class="pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+            <span>How I work</span>
+          </div>
+
+          <div class="process-dynamic-content" id="processContent">
+            <h3 class="process-step-title" id="processStepTitle">01 Discovery Call</h3>
+            <p class="process-step-desc" id="processStepDesc">
+              We will make a 30 minutes free consultation so that I can get to learn about your specific needs and come up with a plan.
+            </p>
+          </div>
+
+          <!-- Step navigation tabs -->
+          <div class="process-steps-tabs" role="tablist" aria-label="Process steps">
+            <button class="step-tab-btn active" data-step="1" role="tab" aria-selected="true">Step 01</button>
+            <button class="step-tab-btn" data-step="2" role="tab" aria-selected="false">Step 02</button>
+            <button class="step-tab-btn" data-step="3" role="tab" aria-selected="false">Step 03</button>
+            <button class="step-tab-btn" data-step="4" role="tab" aria-selected="false">Step 04</button>
+          </div>
+        </article>
+
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
